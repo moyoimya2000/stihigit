@@ -1,0 +1,41 @@
+@font-face { font-family: "Menuet"; src: url("Menuet.ttf") 
+format("truetype"); font-style: normal; font-weight: normal; }
+*{margin: 0; padding: 0;}
+body{
+background-color: black;
+overflow: hidden;
+}
+.btn{ font-size: 2rem; }
+.btn:hover{color: greenyellow;}
+h1{
+text-align: center;
+color: lawngreen;
+font-family: 'Menuet';
+}
+button{
+width: 95%;
+margin-top: 5%;
+animation: 21s anknp infinite;
+letter-spacing: 1px;
+}
+@keyframes anknp {
+0% { color: lawngreen; letter-spacing: 1px; }
+25% { color: orange; letter-spacing: 4px; }
+50% { color: blue; letter-spacing: 7px; }
+75% { color: red; letter-spacing: 4px; }
+100% { color: lawngreen; letter-spacing: 1px; }
+}
+#bg-56 { 
+position: absolute;
+width: 100%; 
+height: 100vh; 
+z-index: -1;
+}
+*{
+-webkit-user-select: none;
+-khtml-user-select: none;
+-moz-user-select: none;
+-ms-user-select: none;
+user-select: none;
+}
+    

@@ -1,0 +1,30 @@
+.container { 
+    text-align: center; 
+}
+  .fade-in {  
+      opacity: 0; 
+      animation: fadeIn ease-in 1; 
+      animation-fill-mode: forwards; 
+      animation-duration: 15s; 
+    }
+  @keyframes fadeIn {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+  }
+  .animate__slideOutRight{
+    --animate-duration: 15s;
+  }
+  .animate__slideOutLeft{
+    --animate-duration: 15s;
+  }
+  .animate__slideInRight{
+    --animate-duration: 15s;
+  }
+  .animate__slideInLeft{
+    --animate-duration: 15s;
+  }
+  

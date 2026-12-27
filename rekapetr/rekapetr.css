@@ -1,0 +1,27 @@
+* { margin: 0; padding: 0; }
+body { 
+min-height: 100vh;	
+overflow: hidden;
+}
+#particles-js{ height:100vh; z-index: -3;
+background-color: rgb(10, 2, 37); 
+}
+
+.stihi { color: rgb(224, 238, 207);
+padding: 1rem 7rem .1rem 7rem;
+position: absolute;
+margin: 0 auto;
+font-size: 18px;
+text-align: center;
+justify-content: center;
+align-items: center;
+line-height: 1.4;
+}
+
+*{
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}

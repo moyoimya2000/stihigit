@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css?family=Pacifico");
+@import url("https://fonts.googleapis.com/css2?family=Oi&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kablammo&family=Marck+Script&family=Oi&display=swap");
+*{margin: 0; padding: 0;}
+body{padding-top: .5rem;
+background-image: linear-gradient(to right top, rgb(161, 228, 161), rgb(96, 96, 211))
+}
+#output-text{ 
+margin-left: 1rem;
+margin-top: 1rem;
+font-size: 24px;
+line-height: 2.4;
+}
+.input{
+width: 300px;
+}
+.vibersh{
+margin-left: 1rem;
+font-size: 24px;
+}

@@ -1,0 +1,24 @@
+* { margin: 0; padding: 0; }
+body { 
+min-height: 100vh;	
+overflow: hidden;
+}
+#particles-js{ height:100vh; z-index: -3;
+background-color: rgb(164, 195, 238); 
+}
+
+.stihpetr { 
+padding: 1rem 7rem 2rem 7rem;
+position: absolute;
+margin: 0 auto;
+font-size: 18px;
+text-align: center;
+justify-content: center;
+align-items: center;
+line-height: .7;
+}
+.fitpicture {
+position: absolute;
+padding-top: 1rem;
+width: 660px;
+}

@@ -1,0 +1,41 @@
+* { margin: 0; padding: 0; }
+body { 
+min-height: 100vh;	
+overflow: hidden;
+}
+#particles-js{ height:100vh; z-index: -3;
+background-color: rgb(141, 192, 169); 
+}
+
+.stihreka { 
+padding: 1rem 7rem 2rem 7rem;
+position: absolute;
+margin: 0 auto;
+font-size: 18px;
+text-align: center;
+justify-content: center;
+align-items: center;
+line-height: .7;
+}
+.opisreka
+{ display: block;
+background-color: rgb(30, 7, 57);
+color: white;
+opacity: .5;
+margin: 3rem 15rem 3rem 1rem;
+margin: 3rem 3rem 3rem 3rem;
+position: absolute;
+font-size: 1.3rem;
+align-items: center;
+border: 3px solid rgb(35, 101, 22);
+border-radius: 1rem;
+margin-right: 2.5rem;
+}
+
+*{
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}

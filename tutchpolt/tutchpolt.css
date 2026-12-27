@@ -1,0 +1,29 @@
+* { margin: 0; padding: 0; }
+body { 
+min-height: 100vh;	
+overflow: hidden;
+}
+#particles-js{ height:100vh; z-index: -3;
+background-color: rgb(195, 184, 231); 
+}
+a{text-decoration: none;}
+button{margin-left: 1rem; margin-top: .2rem;}
+.dpsknp{font-size: 14px; color: red;}
+.stihi { color: rgb(1, 20, 4);
+padding: 1rem 2rem .1rem 1rem;
+position: absolute;
+margin: 0 auto;
+font-size: 18px;
+text-align: center;
+justify-content: center;
+align-items: center;
+line-height: 1.4;
+}
+
+*{
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
